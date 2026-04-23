@@ -16,3 +16,5 @@
 
 export {LyriaView} from './Lyria';
 export {SuggestionsView} from './Suggestions';
+export {XYPadView} from './XYPad';
+export {KnobsView} from './Knobs';

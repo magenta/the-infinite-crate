@@ -22,3 +22,4 @@ export {ChatView} from './chat';
 export {InspirationView} from './inspo';
 export {SuggestionsView} from './lyria';
 export {PluginView, ControlBar, tabs, type TabProps} from './plugin';
+export {XYPadView, KnobsView} from './lyria';

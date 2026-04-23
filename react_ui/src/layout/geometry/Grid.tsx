@@ -24,6 +24,7 @@ const gridVariants = cva('grid gap-5', {
     cols: {
       2: 'grid-cols-2',
       3: 'grid-cols-3',
+      4: 'grid-cols-4',
       6: 'grid-cols-6',
       '2-1': 'grid-cols-[2fr_1fr]',
       '2-1-1': 'grid-cols-[2fr_1fr_1fr]',

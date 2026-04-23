@@ -1,8 +1,9 @@
 import {Flex} from '@/layout/geometry';
-import {LyriaView, SuggestionsView} from '@/layout/views';
+import {LyriaView, XYPadView, KnobsView} from '@/layout/views';
 import {Transport} from '@/components/transport';
 import {Div} from '@/layout/geometry';
 import {cn} from '@/lib/utils';
+import {TabsList, TabsTrigger} from '@/components/ui';
 
 export interface TabProps {
   id: string;
@@ -12,11 +13,8 @@ export interface TabProps {
 
 export const tabs = [
   LyriaView,
-  SuggestionsView,
-  /* Ideas for more tabs and controls: */
-  // InspirationView,
-  // ChatView,
-  // FXView,
+  XYPadView,
+  KnobsView,
 ];
 
 const ControlBar: React.FC = () => {
@@ -36,13 +34,13 @@ const ControlBar: React.FC = () => {
         <InputRecButton />
       </Flex> */}
       {/* Multiple tabs could room for additional controls */}
-      {/* <TabsList>
+      <TabsList className={tabsList}>
         {tabs.map((tab, key) => (
           <TabsTrigger key={key} value={tab.id}>
             {tab.label}
           </TabsTrigger>
         ))}
-      </TabsList> */}
+      </TabsList>
 
       <Transport />
       {/* Example of output volume control */}
@@ -56,9 +54,10 @@ const ControlBar: React.FC = () => {
 
 const titleContainer = 'text-[50px]';
 const controlBarContainer =
-  'flex justify-center w-plugin mt-[100px] mb-[0px] gap-[200px]';
+  'flex justify-center w-plugin mt-[100px] mb-[0px] gap-[40px]';
 const wordInfinite = 'font-bold mt-[3px] cursor-default';
 const wordBeta = 'text-sm font-medium mb-[30px] cursor-default';
 const fontBorder = '';
+const tabsList = 'ml-8 mt-[13px]';
 
 export {ControlBar};

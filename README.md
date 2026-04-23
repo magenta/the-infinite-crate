@@ -21,7 +21,7 @@ The plugin is built with Typescript/React for the UI (with hot reload for rapid 
 ### MacOS
 1. Install IDE and dependencies:
     - Xcode + command line tools
-    - Download "JUCE and Projucer": https://juce.com/download/
+    - Download "JUCE and Projucer": https://juce.com/download/ (JUCE version 8.0.12)
     - Use [brew](https://brew.sh/) to install "npm" and "openssl@3"
 2. Clone this repo
 3. Run "cd react_ui && npm run init"
@@ -33,7 +33,7 @@ The plugin is built with Typescript/React for the UI (with hot reload for rapid 
 ### Windows
 1. Install IDE and dependencies:
     - Visual Studio 2022
-    - Download "JUCE and Projucer": https://juce.com/download/
+    - Download "JUCE and Projucer": https://juce.com/download/ (JUCE version 8.0.12)
     - Install "OpenSSL" from [Shining Light Productions](https://slproweb.com/products/Win32OpenSSL.html) or other source
 4. Clone this repo
 5. Run "cd react_ui && npm run init" 
